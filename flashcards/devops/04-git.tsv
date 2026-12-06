@@ -1,0 +1,15 @@
+`git fetch` vs `git pull`?	fetch downloads remote commits without touching your branch; pull = fetch + merge (or rebase) into the current branch.
+Merge vs rebase?	Merge joins histories with a merge commit. Rebase replays your commits on top of another base, giving linear history but rewriting commit IDs.
+Why never rebase a shared branch?	It rewrites commits others already have; they get diverged history and duplicate commits.
+What is the staging area (index)?	The snapshot of changes that will go into the next commit; you fill it with `git add`.
+How do you undo the last commit but keep the changes?	`git reset --soft HEAD~1` (changes stay staged).
+`git revert` vs `git reset`?	revert creates a new commit that undoes an old one (safe on shared branches). reset moves the branch pointer (rewrites history).
+What is a fast-forward merge?	When the target branch has no new commits, Git just moves its pointer forward; no merge commit.
+What does a Conventional Commit look like?	`type(scope): description`, e.g. `feat(api): add health endpoint`. Types: feat, fix, docs, chore, test, refactor, ci.
+What is branch protection on main?	Rules that block direct pushes and require a pull request (often reviews and passing checks) before merging.
+How do you resolve a merge conflict?	Edit the files between the <<<<<<< ======= >>>>>>> markers, `git add` them, then `git commit` (or `git rebase --continue`).
+What does `git stash` do?	Saves uncommitted changes aside and cleans the working tree; `git stash pop` brings them back.
+SSH vs HTTPS remote?	SSH authenticates with a key pair (no tokens typed); HTTPS uses a personal access token or credential manager.
+A secret was committed and pushed. What do you do first?	Revoke/rotate the secret immediately. Then remove it from history (git filter-repo / BFG) and force-push; deleting the file is not enough.
+What is `.gitignore` for, and does it untrack committed files?	Lists paths Git should not track. It does not untrack files already committed; use `git rm --cached`.
+What does `git log --oneline --graph --all` show?	All branches as a compact commit graph, one line per commit.

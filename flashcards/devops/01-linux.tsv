@@ -1,0 +1,18 @@
+What does `chmod 754 file` set?	Owner rwx (7), group r-x (5), others r-- (4).
+What do the `r`, `w`, `x` bits mean on a directory?	r = list names, w = create/delete/rename entries, x = enter it and access entries by name.
+What is the sticky bit and where is it used?	On a directory, only the file's owner (or root) can delete/rename a file. Used on /tmp (drwxrwxrwt).
+What does setuid do on an executable?	The program runs with the file owner's privileges, not the caller's. Example: /usr/bin/passwd runs as root.
+What is `umask` and what does 022 give for new files?	A mask removed from default permissions. Files 666-022 = 644, directories 777-022 = 755.
+Difference between a process and a thread?	A process has its own memory space; threads share the memory of the process they belong to.
+What does PID 1 do on a modern Linux system?	It is the init system (usually systemd): starts services and adopts orphaned processes.
+SIGTERM vs SIGKILL?	SIGTERM (15) asks the process to exit and can be handled. SIGKILL (9) is handled by the kernel; the process cannot catch or ignore it.
+What is a zombie process?	A process that has exited but whose parent hasn't read its exit status (wait). It holds only a PID entry.
+What does `/etc` contain?	System-wide configuration files.
+What does `/var` contain?	Variable data: logs (/var/log), caches, spools, databases.
+Hard link vs symbolic link?	A hard link is another name for the same inode (same filesystem only). A symlink is a file pointing to a path; it breaks if the target is removed.
+How do you find which process listens on port 8080?	`ss -ltnp | grep 8080` (or `sudo lsof -i :8080`).
+What do stdin, stdout and stderr map to?	File descriptors 0, 1 and 2. `2>&1` sends stderr to wherever stdout goes.
+What does `systemctl enable --now nginx` do?	Starts nginx now and enables it to start at boot.
+How do you follow the logs of a systemd service?	`journalctl -u <service> -f`.
+What does `df -h` show vs `du -sh dir`?	df: free/used space per filesystem. du: space used by a directory tree.
+Why should SSH password login be disabled on servers?	Keys can't be brute-forced like passwords. Set `PasswordAuthentication no` in sshd_config and use key auth.
