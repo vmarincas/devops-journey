@@ -1,0 +1,40 @@
+Notite Linux:
+- Linux is the operating kernel name
+- bash is an acronym for Bourne Again SHell, a reference tot the fact that bash is an enhanced replacement for sh, the original Unix shell written by Steve Bourne
+- if in shell we see # instead of $ it means we have superuser priviliges
+- date shows the current time
+- df shows available disk space
+- pwd shows the current working directory
+- cd lets you change the directory
+- ls lists the current directory contents
+- when using cd . means the working directory path while .. means the root of the working directory
+- cd - changes the directory to the last used directory
+- ls -a shows you the hidden files
+- file allows you to determine file type
+- less view file contents
+- ls and a path allows you to see the contents fo a given folder
+- ls allows us to list multiple folder contents
+- ls -l means long format and shows us more information
+- ls -t sort based on the modification time
+- ls -lt shows us a long format list sorted based on modification time
+- ls -lt --reverse shows the list in reverse
+- ls -a shows all the files including . and .., while -A doesnt show . and ..
+- ls -h shows bytes in human readeble formats like MB
+- ls -S sorts results based on size
+- less allows us to read a text file easy and we can exit it using q
+- /bin file contains binaries9programs0 that must be present for the system to run or boot
+- /boot contains the Linux Kernel, the initial RAm disk image, boot loader
+- in /boot we can also find ./grub/grub.cfg or menu.lst which are used to configure the boot loader
+- in /boot we can also find ./vmlinuz which is the linux kernel
+- /dev special directory which contains device nodes, everything is a file aplies to devices, so dev is where the kernel maintains a list of all devices it understands
+- /etc contains all of the system wide configuration files, everything should be readable text
+- /etc/crontab defines when automated jobs will run on systems that use the cron program
+- /etc/fstab a tabel of storage devices and their asociated mount points
+- /etc/passwd a list of the user accounts
+- /home is the given directory for each user where they can write
+- /lib contains shared library files used by core system programs, windows equivalent of DLL
+- /lost+found the system recovery folder, while nothing bad happens to the system it should be empty
+- /media contains mount points for removable media such as USB and CDROM
+- /mnt on older linux systems contains mount point for devices which were mounted manually
+- /opt is used to install optional software, commercial software products which might be installed on the system
+
