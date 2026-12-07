@@ -1,0 +1,7 @@
+# Totul cu LF, ca scripturile să meargă în Linux chiar dacă editezi din Windows
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.jpg binary
+*.apkg binary
+*.zip binary
