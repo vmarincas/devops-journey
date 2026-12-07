@@ -11,15 +11,15 @@ Jurnalul zilnic. Cea mai nouă zi sus. Patru rânduri pe zi, 5 minute.
 - Timp:
 -->
 
-Șablon:
-## 2026-12-06 · S0 · Setup
-- Făcut:WSL2 + Ubuntu, Git, cheie SSH, repo, starter, PR
-- Blocat la:-
-- Întrebare pentru agent:-
-- Timp:-
+## 2026-12-07 · S0 · Setup
+- Făcut: ajustat LOG si validat commits
+- Blocat la: -
+- Întrebare pentru agent: nano este mai bun ca si vim?
+- Timp: 10 min
+
 
 ## 2026-12-06 · S0 · Setup
-- Făcut: COMPLETEAZĂ (WSL2 + Ubuntu, Git, cheie SSH, repo, starter, PR)
-- Blocat la: COMPLETEAZĂ
-- Întrebare pentru agent: COMPLETEAZĂ
-- Timp: COMPLETEAZĂ
+- Făcut: repo public, starter structure, 2 commit-uri pe chore/starter
+- Blocat la: n-am deschis PR-ul și nu am dat merge
+- Întrebare pentru agent: trebuie sa retin cum ar trebui sa fac setu de la 0 eu
+- Timp: 20 min
